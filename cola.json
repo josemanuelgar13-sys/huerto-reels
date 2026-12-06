@@ -1,0 +1,55 @@
+{
+  "instrucciones": "Cola de reels de prueba. La tarea programada publica cada 6 horas el primer elemento con publicado=null y lo marca.",
+  "base_url": "https://raw.githubusercontent.com/josemanuelgar13-sys/huerto-reels/main/reels/",
+  "cola": [
+    {
+      "archivo": "ytcsn-cinco-segundos-v1-calido.mp4",
+      "version": "cálido atardecer",
+      "caption": "Danos 5 segundos para convencerte🥹🎶\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas‼️ Pincha en el link de nuestro perfil🩵",
+      "publicado": "2026-12-06T22:42:00Z",
+      "media_id": "18007082675806980"
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v2-frio.mp4",
+      "version": "frío y limpio",
+      "caption": "5 segundos y te quedas, apuesta?😏🦩\n\nY Tú Como Si Nada✨ ya revolotea por todas las plataformas🩵 link en el perfil🎶",
+      "publicado": null,
+      "media_id": null
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v3-vintage.mp4",
+      "version": "vintage",
+      "caption": "Si en 5 segundos no te ha enganchado, te devolvemos el scroll🤣❤️‍🔥\n\nY Tú Como Si Nada🦩✨ en todas las plataformas‼️",
+      "publicado": null,
+      "media_id": null
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v4-cine.mp4",
+      "version": "cine (teal & orange)",
+      "caption": "Dos guitarras, un banco y 5 segundos para convencerte🎸🥹\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil🩵",
+      "publicado": null,
+      "media_id": null
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v5-luminoso.mp4",
+      "version": "luminoso natural",
+      "caption": "Danos 5 segunditos🙏🦩\n\nY Tú Como Si Nada✨ nuestra canción nueva, ya en todas las plataformas❤️‍🔥",
+      "publicado": null,
+      "media_id": null
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v6-moody.mp4",
+      "version": "contraste alto, moody",
+      "caption": "En quién te hace pensar?🥺🦩\n\nY Tú Como Si Nada✨ ya está en todas las plataformas‼️ link en el perfil🩵",
+      "publicado": null,
+      "media_id": null
+    },
+    {
+      "archivo": "ytcsn-cinco-segundos-v7-byn.mp4",
+      "version": "blanco y negro",
+      "caption": "5 segundos. Solo te pedimos eso🖤🎶\n\nY Tú Como Si Nada🦩✨ en todas las plataformas, link en el perfil",
+      "publicado": null,
+      "media_id": null
+    }
+  ]
+}
