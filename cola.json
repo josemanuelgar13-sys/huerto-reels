@@ -1,55 +1,128 @@
 {
-  "instrucciones": "Cola de reels de prueba. La tarea programada publica cada 6 horas el primer elemento con publicado=null y lo marca.",
+  "instrucciones": "Cada vídeo tiene una hora fija (hora de España). La tarea programada corre cada 3 horas; en cada ejecución publica la siguiente versión pendiente (publicado=null) SOLO del vídeo cuya 'hora' coincide con la hora actual. Así cada vídeo publica una versión al día y los vídeos van separados 3 horas.",
   "base_url": "https://raw.githubusercontent.com/josemanuelgar13-sys/huerto-reels/main/reels/",
-  "cola": [
+  "horas_disponibles": [
+    "11:45",
+    "14:45",
+    "17:45",
+    "20:45",
+    "23:45",
+    "02:45",
+    "05:45",
+    "08:45"
+  ],
+  "videos": [
     {
-      "archivo": "ytcsn-cinco-segundos-v1-calido.mp4",
-      "version": "cálido atardecer",
-      "caption": "Danos 5 segundos para convencerte🥹🎶\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas‼️ Pincha en el link de nuestro perfil🩵",
-      "publicado": "2026-12-06T22:42:00Z",
-      "media_id": "18007082675806980"
+      "id": "cinco-segundos",
+      "titulo": "Danos 5 segundos (Y Tú Como Si Nada)",
+      "hora": "11:45",
+      "versiones": [
+        {
+          "archivo": "ytcsn-cinco-segundos-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "Danos 5 segundos para convencerte🥹🎶\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas‼️ Pincha en el link de nuestro perfil🩵",
+          "publicado": "2026-12-06T22:42:00Z",
+          "media_id": "18007082675806980"
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "5 segundos y te quedas, apuesta?😏🦩\n\nY Tú Como Si Nada✨ ya revolotea por todas las plataformas🩵 link en el perfil🎶",
+          "publicado": "2026-12-07T04:46:52Z",
+          "media_id": "17933025147181829"
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "Si en 5 segundos no te ha enganchado, te devolvemos el scroll🤣❤️‍🔥\n\nY Tú Como Si Nada🦩✨ en todas las plataformas‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Dos guitarras, un banco y 5 segundos para convencerte🎸🥹\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Danos 5 segunditos🙏🦩\n\nY Tú Como Si Nada✨ nuestra canción nueva, ya en todas las plataformas❤️‍🔥",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "En quién te hace pensar?🥺🦩\n\nY Tú Como Si Nada✨ ya está en todas las plataformas‼️ link en el perfil🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-cinco-segundos-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "5 segundos. Solo te pedimos eso🖤🎶\n\nY Tú Como Si Nada🦩✨ en todas las plataformas, link en el perfil",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     },
     {
-      "archivo": "ytcsn-cinco-segundos-v2-frio.mp4",
-      "version": "frío y limpio",
-      "caption": "5 segundos y te quedas, apuesta?😏🦩\n\nY Tú Como Si Nada✨ ya revolotea por todas las plataformas🩵 link en el perfil🎶",
-      "publicado": "2026-12-07T04:46:52Z",
-      "media_id": "17933025147181829"
-    },
-    {
-      "archivo": "ytcsn-cinco-segundos-v3-vintage.mp4",
-      "version": "vintage",
-      "caption": "Si en 5 segundos no te ha enganchado, te devolvemos el scroll🤣❤️‍🔥\n\nY Tú Como Si Nada🦩✨ en todas las plataformas‼️",
-      "publicado": null,
-      "media_id": null
-    },
-    {
-      "archivo": "ytcsn-cinco-segundos-v4-cine.mp4",
-      "version": "cine (teal & orange)",
-      "caption": "Dos guitarras, un banco y 5 segundos para convencerte🎸🥹\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil🩵",
-      "publicado": null,
-      "media_id": null
-    },
-    {
-      "archivo": "ytcsn-cinco-segundos-v5-luminoso.mp4",
-      "version": "luminoso natural",
-      "caption": "Danos 5 segunditos🙏🦩\n\nY Tú Como Si Nada✨ nuestra canción nueva, ya en todas las plataformas❤️‍🔥",
-      "publicado": null,
-      "media_id": null
-    },
-    {
-      "archivo": "ytcsn-cinco-segundos-v6-moody.mp4",
-      "version": "contraste alto, moody",
-      "caption": "En quién te hace pensar?🥺🦩\n\nY Tú Como Si Nada✨ ya está en todas las plataformas‼️ link en el perfil🩵",
-      "publicado": null,
-      "media_id": null
-    },
-    {
-      "archivo": "ytcsn-cinco-segundos-v7-byn.mp4",
-      "version": "blanco y negro",
-      "caption": "5 segundos. Solo te pedimos eso🖤🎶\n\nY Tú Como Si Nada🦩✨ en todas las plataformas, link en el perfil",
-      "publicado": null,
-      "media_id": null
+      "id": "yano",
+      "titulo": "Ya No (Manuel Carrasco, cover)",
+      "hora": "14:45",
+      "versiones": [
+        {
+          "archivo": "yano-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "Conocías esta canción de Manuel Carrasco?❤️‍🔥🦩\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil o búscala en cualquier plataforma‼️🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "Ya No🥹 del maestro Manuel Carrasco, desde nuestro huerto🌱🎶\n\nY si te gusta cómo suena, dale una oreja a Y Tú Como Si Nada🦩✨ link en el perfil🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "Cuánto llevabas sin escuchar este tema del Maestro?🦩❤️‍🔥\n\nNuestra canción nueva, Y Tú Como Si Nada✨, ya está en todas las plataformas‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Una de las más bonitas de Manuel Carrasco, la conocías??🥹🎶\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Ya No✨ cantando bajo el olivo hasta que Manuel Carrasco nos dé un like🤣❤️‍🔥\n\nY Tú Como Si Nada🦩 ya revolotea por todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "Esta canción duele bonito🥺🎶\n\nSi te ha gustado esta versión, escucha Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️ link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "yano-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "Ya No🖤 Manuel Carrasco\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
