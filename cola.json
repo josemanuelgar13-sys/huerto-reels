@@ -281,6 +281,62 @@
           "media_id": null
         }
       ]
+    },
+    {
+      "id": "primera-persona",
+      "titulo": "A la Primera Persona (Alejandro Sanz) - José",
+      "hora": "20:00",
+      "versiones": [
+        {
+          "archivo": "primera-persona-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "Cantando A la Primera Persona hasta que Alejandro Sanz nos dé un Like❤️‍🔥🎶🥹\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "José, una guitarra y A la Primera Persona del maestro🥹🎸 @alejandrosanz\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "Danos 5 segundos para convencerte de que nos sigas🙏🎶 A la Primera Persona de Alejandro Sanz\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Conocías esta de Alejandro Sanz??🙄❤️‍🔥 A la Primera Persona, versión de José\n\nSi te gusta cómo suena, dale una oreja a Y Tú Como Si Nada🦩✨‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Cuando José coge la guitarra y se arranca con Alejandro Sanz🤭✨\n\nY Tú Como Si Nada🦩 ya revolotea por todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "A la Primera Persona🥺 una de las más bonitas del maestro\n\nEscucha Y Tú Como Si Nada🦩✨ que la acabamos de sacar, link en el perfil‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "primera-persona-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "A la Primera Persona🖤 Alejandro Sanz, por José\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
