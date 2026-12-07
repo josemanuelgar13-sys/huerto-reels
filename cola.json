@@ -505,6 +505,62 @@
           "media_id": null
         }
       ]
+    },
+    {
+      "id": "tarifa-mix",
+      "titulo": "Mix Alejandro Sanz en Tarifa (El alma al aire, Mi marciana, Te lo agradezco pero no)",
+      "hora": "00:00",
+      "versiones": [
+        {
+          "archivo": "tarifa-mix-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "Si tuvieras que elegir entre estas 3 canciones, con cuál te quedarías?👇🎶 El alma al aire, Mi marciana o Te lo agradezco pero no\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "3 temazos de Alejandro Sanz desde Tarifa🌊☀️ hasta que el maestro nos dé un like🤣❤️‍🔥\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "El alma al aire, Mi marciana y Te lo agradezco pero no🥹 un mix de Alejandro Sanz con el levante de Tarifa\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Cuál es tu favorita del maestro?? Comenta 1, 2 o 3👇🎸\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Una guitarra, dos gafas de sol y tres canciones de Alejandro Sanz😎🎶 desde Tarifa\n\nY Tú Como Si Nada🦩✨ ya revolotea por todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "Danos 5 segundos para convencerte de que nos sigas🙏 mix de Alejandro Sanz en Tarifa🌊\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "tarifa-mix-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "El alma al aire · Mi marciana · Te lo agradezco pero no🖤 Tarifa\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
