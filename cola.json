@@ -1,21 +1,11 @@
 {
-  "instrucciones": "Cada vídeo tiene una hora fija (hora de España). La tarea programada corre cada 3 horas; en cada ejecución publica la siguiente versión pendiente (publicado=null) SOLO del vídeo cuya 'hora' coincide con la hora actual. Así cada vídeo publica una versión al día y los vídeos van separados 3 horas.",
+  "instrucciones": "12 huecos al día cada 2 horas (hora de España). Cada vídeo tiene una 'hora' fija y publica UNA versión al día (la primera con publicado=null).",
   "base_url": "https://raw.githubusercontent.com/josemanuelgar13-sys/huerto-reels/main/reels/",
-  "horas_disponibles": [
-    "11:45",
-    "14:45",
-    "17:45",
-    "20:45",
-    "23:45",
-    "02:45",
-    "05:45",
-    "08:45"
-  ],
   "videos": [
     {
       "id": "cinco-segundos",
       "titulo": "Danos 5 segundos (Y Tú Como Si Nada)",
-      "hora": "11:45",
+      "hora": "06:00",
       "versiones": [
         {
           "archivo": "ytcsn-cinco-segundos-v1-calido.mp4",
@@ -71,7 +61,7 @@
     {
       "id": "yano",
       "titulo": "Ya No (Manuel Carrasco, cover)",
-      "hora": "14:45",
+      "hora": "12:00",
       "versiones": [
         {
           "archivo": "yano-v1-calido.mp4",
@@ -127,7 +117,7 @@
     {
       "id": "golpito",
       "titulo": "Al Golpito (Quevedo) - José con guitarra flamenca",
-      "hora": "17:45",
+      "hora": "14:00",
       "versiones": [
         {
           "archivo": "golpito-v1-calido.mp4",
@@ -183,7 +173,7 @@
     {
       "id": "salitre-noche",
       "titulo": "Salitre (Manuel Carrasco y Camilo) - terraza del Albaicín de noche",
-      "hora": "20:45",
+      "hora": "16:00",
       "versiones": [
         {
           "archivo": "salitre-noche-v1-calido.mp4",
