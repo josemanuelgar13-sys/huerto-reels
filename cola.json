@@ -225,6 +225,62 @@
           "media_id": null
         }
       ]
+    },
+    {
+      "id": "ytcsn-estribillo",
+      "titulo": "Y Tú Como Si Nada - estribillo",
+      "hora": "18:00",
+      "versiones": [
+        {
+          "archivo": "ytcsn-estribillo-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "Y TÚ COMO SI NADA🦩✨ el estribillo que no te vas a poder sacar de la cabeza🥹\n\nYa en todas las plataformas‼️ Pincha en el link de nuestro perfil🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "En quién te hace pensar este estribillo?🙄🦩\n\nY Tú Como Si Nada✨ ya está en todas las plataformas, link en el perfil🎶",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "Te lo cantamos al sol para que se te pegue☀️🎶 Y Tú Como Si Nada🦩✨\n\nEscúchala entera en el link de nuestro perfil‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Etiqueta a quien se quedó tan tranquilo💁‍♀️ Y Tú Como Si Nada🦩✨\n\nNuestra canción nueva, en todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Dos guitarras y un estribillo que duele bonito🥺❤️‍🔥 Y Tú Como Si Nada🦩\n\nYa revolotea por todas las plataformas✨ link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "Y tú como si nadaaaa🦩🎶 cántala con nosotros\n\nLa tienes entera en todas las plataformas‼️🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-estribillo-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "Y Tú Como Si Nada🖤🦩\n\nYa en todas las plataformas. Link en el perfil✨",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
