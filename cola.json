@@ -129,11 +129,12 @@
           "media_id": "17999702367106466"
         },
         {
-          "archivo": "golpito-v2-frio.mp4",
-          "version": "frío y limpio",
+          "archivo": "golpito-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
           "caption": "Al Golpito pero por bulerías de terraza🤣🎸\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas, dale una oreja🩵",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "golpito-v2-frio.mp4"
         },
         {
           "archivo": "golpito-v3-vintage.mp4",
