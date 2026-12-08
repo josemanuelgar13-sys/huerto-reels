@@ -548,11 +548,12 @@
           "media_id": "18114777224266735"
         },
         {
-          "archivo": "tarifa-mix-v2-frio.mp4",
-          "version": "frío y limpio",
+          "archivo": "tarifa-mix-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
           "caption": "3 temazos de Alejandro Sanz desde Tarifa🌊☀️ hasta que el maestro nos dé un like🤣❤️‍🔥\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "tarifa-mix-v2-frio.mp4"
         },
         {
           "archivo": "tarifa-mix-v3-vintage.mp4",
