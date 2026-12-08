@@ -108,11 +108,12 @@
           "archivo_respaldo": "yano-v5-luminoso.mp4"
         },
         {
-          "archivo": "yano-v6-moody.mp4",
-          "version": "contraste alto, moody",
+          "archivo": "yano-v6-moody-hdr.mp4",
+          "version": "contraste alto, moody · HDR máx. calidad",
           "caption": "Esta canción duele bonito🥺🎶\n\nSi te ha gustado esta versión, escucha Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️ link en el perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "yano-v6-moody.mp4"
         },
         {
           "archivo": "yano-v7-byn.mp4",
