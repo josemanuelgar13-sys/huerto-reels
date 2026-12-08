@@ -565,11 +565,12 @@
           "archivo_respaldo": "tarifa-mix-v2-frio.mp4"
         },
         {
-          "archivo": "tarifa-mix-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "tarifa-mix-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "El alma al aire, Mi marciana y Te lo agradezco pero no🥹 un mix de Alejandro Sanz con el levante de Tarifa\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "tarifa-mix-v3-vintage.mp4"
         },
         {
           "archivo": "tarifa-mix-v4-cine.mp4",
