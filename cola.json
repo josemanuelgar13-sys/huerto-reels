@@ -448,7 +448,15 @@
           "caption": "Cantando Cuando nadie me ve hasta que Alejandro Sanz nos dé un Like❤️‍🔥🤣 desde nuestro huerto del Albaicín🌱\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
           "publicado": "2026-12-08T09:20:20Z",
           "media_id": "18047911676829675",
-          "archivo_respaldo": "cuando-nadie-v1-calido-hq.mp4"
+          "archivo_respaldo": "cuando-nadie-v1-calido-hq.mp4",
+          "reemplazado": {
+            "media_id_original": "18047911676829675",
+            "media_id": "17959672890312741",
+            "archivo": "cuando-nadie-v1-calido-alt.mp4",
+            "fecha": "2026-12-08T18:50:00Z",
+            "motivo": "0 visualizaciones tras ~9 h",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "cuando-nadie-v2-frio-hq.mp4",
