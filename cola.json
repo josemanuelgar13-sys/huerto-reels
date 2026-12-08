@@ -82,11 +82,12 @@
           "archivo_respaldo": "yano-v2-frio.mp4"
         },
         {
-          "archivo": "yano-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "yano-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "Cuánto llevabas sin escuchar este tema del Maestro?🦩❤️‍🔥\n\nNuestra canción nueva, Y Tú Como Si Nada✨, ya está en todas las plataformas‼️",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "yano-v3-vintage.mp4"
         },
         {
           "archivo": "yano-v4-cine.mp4",
