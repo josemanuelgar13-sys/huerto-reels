@@ -412,11 +412,12 @@
           "archivo_respaldo": "escuchame-v4-cine.mp4"
         },
         {
-          "archivo": "escuchame-v5-luminoso.mp4",
-          "version": "luminoso natural",
+          "archivo": "escuchame-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
           "caption": "Esta canción nos hace sentir jóvenes… o muy viejos jajaja🤣👴 Fondo Flamenco nunca falla\n\nY Tú Como Si Nada🦩✨ ya revolotea por todas las plataformas\n\nQueréis que la hagamos entera?? Comenta👇",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "escuchame-v5-luminoso.mp4"
         },
         {
           "archivo": "escuchame-v6-moody.mp4",
