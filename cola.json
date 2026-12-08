@@ -293,11 +293,12 @@
           "archivo_respaldo": "ytcsn-estribillo-v5-luminoso.mp4"
         },
         {
-          "archivo": "ytcsn-estribillo-v6-moody.mp4",
-          "version": "contraste alto, moody",
+          "archivo": "ytcsn-estribillo-v6-moody-hdr.mp4",
+          "version": "contraste alto, moody · HDR máx. calidad",
           "caption": "Si este estribillo te ha recordado a alguien, la canción entera te va a gustar más🥺🦩\n\nY Tú Como Si Nada✨ link en el perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "ytcsn-estribillo-v6-moody.mp4"
         },
         {
           "archivo": "ytcsn-estribillo-v7-byn.mp4",
