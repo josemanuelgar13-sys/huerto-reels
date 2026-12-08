@@ -22,11 +22,12 @@
           "media_id": "17933025147181829"
         },
         {
-          "archivo": "ytcsn-cinco-segundos-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "ytcsn-cinco-segundos-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "En quién te hace pensar esta canción?🦩\n\nY Tú Como Si Nada✨ entera en Spotify y en el link de nuestro perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "ytcsn-cinco-segundos-v3-vintage.mp4"
         },
         {
           "archivo": "ytcsn-cinco-segundos-v4-cine.mp4",
