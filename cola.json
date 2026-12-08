@@ -330,11 +330,12 @@
           "archivo_respaldo": "primera-persona-v4-cine.mp4"
         },
         {
-          "archivo": "primera-persona-v5-luminoso.mp4",
-          "version": "luminoso natural",
+          "archivo": "primera-persona-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
           "caption": "Cuando sale la guitarra y nos arrancamos con Alejandro Sanz🤭✨\n\nY Tú Como Si Nada🦩 ya revolotea por todas las plataformas🩵",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "primera-persona-v5-luminoso.mp4"
         },
         {
           "archivo": "primera-persona-v6-moody.mp4",
