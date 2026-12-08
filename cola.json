@@ -420,11 +420,12 @@
           "archivo_respaldo": "escuchame-v5-luminoso.mp4"
         },
         {
-          "archivo": "escuchame-v6-moody.mp4",
-          "version": "contraste alto, moody",
+          "archivo": "escuchame-v6-moody-hdr.mp4",
+          "version": "contraste alto, moody · HDR máx. calidad",
           "caption": "Politono, tono de llamada y canción de la sobremesa🥹📱 Escúchame Mujer, hace casi 20 años\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "escuchame-v6-moody.mp4"
         },
         {
           "archivo": "escuchame-v7-byn.mp4",
