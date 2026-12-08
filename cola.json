@@ -402,11 +402,12 @@
           "archivo_respaldo": "escuchame-v3-vintage.mp4"
         },
         {
-          "archivo": "escuchame-v4-cine.mp4",
-          "version": "cine (teal & orange)",
+          "archivo": "escuchame-v4-cine-hdr.mp4",
+          "version": "cine (teal & orange) · HDR máx. calidad",
           "caption": "Cuando un toque al móvil significaba \"te estoy pensando\"🥺📞 Escúchame Mujer🎶\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "escuchame-v4-cine.mp4"
         },
         {
           "archivo": "escuchame-v5-luminoso.mp4",
