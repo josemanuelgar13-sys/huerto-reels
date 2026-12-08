@@ -288,11 +288,12 @@
       "hora": "02:00",
       "versiones": [
         {
-          "archivo": "primera-persona-v1-calido.mp4",
-          "version": "cálido atardecer",
+          "archivo": "primera-persona-v1-calido-hdr.mp4",
+          "version": "cálido atardecer · HDR máx. calidad",
           "caption": "Cantando A la Primera Persona hasta que Alejandro Sanz nos dé un Like❤️‍🔥🎶🥹\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "primera-persona-v1-calido.mp4"
         },
         {
           "archivo": "primera-persona-v2-frio.mp4",
