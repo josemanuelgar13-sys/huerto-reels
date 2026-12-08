@@ -484,11 +484,12 @@
           "archivo_respaldo": "fue-v2-frio.mp4"
         },
         {
-          "archivo": "fue-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "fue-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "Conocías esta canción de Manuel Carrasco?🙄❤️‍🔥 Fue\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "fue-v3-vintage.mp4"
         },
         {
           "archivo": "fue-v4-cine.mp4",
