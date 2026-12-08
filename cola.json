@@ -836,6 +836,62 @@
           "media_id": null
         }
       ]
+    },
+    {
+      "id": "ytcsn-atardecer",
+      "titulo": "Y Tú Como Si Nada - promo atardecer junto al mar",
+      "hora": "13:00",
+      "versiones": [
+        {
+          "archivo": "ytcsn-atardecer-v1-calido-hdr.mp4",
+          "version": "cálido atardecer · HDR máx. calidad",
+          "caption": "Danos 5 segundos… y la canción entera te espera en Spotify🦩✨\n\nY Tú Como Si Nada, link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
+          "caption": "En quién piensas cuando cae el sol?🌅🦩\n\nY Tú Como Si Nada✨ entera en Spotify y todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
+          "caption": "De qué crees que va esta canción?🙄🦩\n\nLa respuesta está en Spotify: Y Tú Como Si Nada✨",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v4-cine-hdr.mp4",
+          "version": "cine (teal & orange) · HDR máx. calidad",
+          "caption": "Qué te transmite este atardecer con esta canción?🥹🦩\n\nY Tú Como Si Nada✨ completa en el link de nuestro perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
+          "caption": "Compártela con quien te deja mirando el mar😶‍🌫️🦩\n\nY Tú Como Si Nada✨ entera en Spotify",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v6-moody-hdr.mp4",
+          "version": "contraste alto, moody · HDR máx. calidad",
+          "caption": "Solo te hemos enseñado 5 segundos… el resto está en Spotify🤫🦩\n\nY Tú Como Si Nada✨ link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-atardecer-v7-byn-hdr.mp4",
+          "version": "blanco y negro · HDR máx. calidad",
+          "caption": "Y TÚ COMO SI NADA🖤🦩\n\nEn todas las plataformas. Link en el perfil✨",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
