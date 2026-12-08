@@ -242,11 +242,12 @@
           "media_id": "18106416005544350"
         },
         {
-          "archivo": "ytcsn-estribillo-v2-frio.mp4",
-          "version": "frío y limpio",
+          "archivo": "ytcsn-estribillo-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
           "caption": "De qué crees que va esta canción?🙄🦩\n\nLa respuesta está en Spotify: Y Tú Como Si Nada✨",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "ytcsn-estribillo-v2-frio.mp4"
         },
         {
           "archivo": "ytcsn-estribillo-v3-vintage.mp4",
