@@ -603,11 +603,12 @@
           "media_id": "18119189159335240"
         },
         {
-          "archivo": "potra-salvaje-v2-frio.mp4",
-          "version": "frío y limpio",
+          "archivo": "potra-salvaje-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
           "caption": "El móvil apoyado en el coche del Paco y la bahía de fondo🚗🌅 así se graba una Potra Salvaje flamenca\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "potra-salvaje-v2-frio.mp4"
         },
         {
           "archivo": "potra-salvaje-v3-vintage.mp4",
