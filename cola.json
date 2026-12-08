@@ -626,11 +626,12 @@
       "hora": "04:00",
       "versiones": [
         {
-          "archivo": "la-tortura-v1-calido.mp4",
-          "version": "cálido atardecer",
+          "archivo": "la-tortura-v1-calido-hdr.mp4",
+          "version": "cálido atardecer · HDR máx. calidad",
           "caption": "LA TORTURA pero aflamencada💃🔥 desde nuestra terraza de La Casería🌊\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "la-tortura-v1-calido.mp4"
         },
         {
           "archivo": "la-tortura-v2-frio.mp4",
