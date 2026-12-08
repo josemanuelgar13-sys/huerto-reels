@@ -656,11 +656,12 @@
           "archivo_respaldo": "potra-salvaje-v4-cine.mp4"
         },
         {
-          "archivo": "potra-salvaje-v5-luminoso.mp4",
-          "version": "luminoso natural",
+          "archivo": "potra-salvaje-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
           "caption": "Gonza a la guitarra, Paco de Jauja de invitado de lujo y la bahía de testigo🥹🌊 Potra Salvaje🔥\n\nY Tú Como Si Nada🦩✨ ya revolotea por todas las plataformas",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "potra-salvaje-v5-luminoso.mp4"
         },
         {
           "archivo": "potra-salvaje-v6-moody.mp4",
