@@ -780,6 +780,62 @@
           "archivo_respaldo": "la-tortura-v7-byn.mp4"
         }
       ]
+    },
+    {
+      "id": "nino",
+      "titulo": "NIÑO (Milo J)",
+      "hora": "01:00",
+      "versiones": [
+        {
+          "archivo": "nino-v1-calido.mp4",
+          "version": "cálido atardecer",
+          "caption": "NIÑO de Milo J🥺 la acabamos de descubrir y nos ha roto. Preciosa y cruda como la vida misma\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v2-frio.mp4",
+          "version": "frío y limpio",
+          "caption": "Conocías esta canción de Milo J??🙄🎸 NIÑO\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v3-vintage.mp4",
+          "version": "vintage",
+          "caption": "Hay canciones que te encuentran cuando las necesitas🥹 NIÑO, Milo J\n\nQueréis que la hagamos entera?? Comenta👇",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v4-cine.mp4",
+          "version": "cine (teal & orange)",
+          "caption": "Danos 5 segundos para convencerte de que nos sigas🙏 NIÑO de Milo J, a guitarra\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v5-luminoso.mp4",
+          "version": "luminoso natural",
+          "caption": "Cruda, bonita y verdad🥺🎶 un abrazo hasta Argentina🇦🇷 NIÑO, Milo J\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v6-moody.mp4",
+          "version": "contraste alto, moody",
+          "caption": "A quién le dedicarías esta canción?🥹 NIÑO, Milo J\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "nino-v7-byn.mp4",
+          "version": "blanco y negro",
+          "caption": "NIÑO🖤 Milo J\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
