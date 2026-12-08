@@ -72,11 +72,12 @@
           "media_id": "18424013674081074"
         },
         {
-          "archivo": "yano-v2-frio.mp4",
-          "version": "frío y limpio",
+          "archivo": "yano-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
           "caption": "Ya No🥹 del maestro Manuel Carrasco, desde nuestro huerto🌱🎶\n\nY si te gusta cómo suena, dale una oreja a Y Tú Como Si Nada🦩✨ link en el perfil🩵",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "yano-v2-frio.mp4"
         },
         {
           "archivo": "yano-v3-vintage.mp4",
