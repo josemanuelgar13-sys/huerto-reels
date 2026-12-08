@@ -661,11 +661,12 @@
           "archivo_respaldo": "la-tortura-v3-vintage.mp4"
         },
         {
-          "archivo": "la-tortura-v4-cine.mp4",
-          "version": "cine (teal & orange)",
+          "archivo": "la-tortura-v4-cine-hdr.mp4",
+          "version": "cine (teal & orange) · HDR máx. calidad",
           "caption": "Quién se acuerda de este temazo??🥹🔥 La Tortura aflamencada desde La Casería\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "la-tortura-v4-cine.mp4"
         },
         {
           "archivo": "la-tortura-v5-luminoso.mp4",
