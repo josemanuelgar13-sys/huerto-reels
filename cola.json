@@ -676,11 +676,12 @@
           "archivo_respaldo": "potra-salvaje-v6-moody.mp4"
         },
         {
-          "archivo": "potra-salvaje-v7-byn.mp4",
-          "version": "blanco y negro",
+          "archivo": "potra-salvaje-v7-byn-hdr.mp4",
+          "version": "blanco y negro · HDR máx. calidad",
           "caption": "Potra Salvaje🖤 por bulerías, frente a la bahía\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "potra-salvaje-v7-byn.mp4"
         }
       ]
     },
