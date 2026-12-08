@@ -515,11 +515,12 @@
           "archivo_respaldo": "fue-v4-cine.mp4"
         },
         {
-          "archivo": "fue-v5-luminoso.mp4",
-          "version": "luminoso natural",
+          "archivo": "fue-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
           "caption": "Fue✨ cantando hasta que Manuel Carrasco nos dé un like🤣❤️‍🔥\n\nY Tú Como Si Nada🦩 ya revolotea por todas las plataformas",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "fue-v5-luminoso.mp4"
         },
         {
           "archivo": "fue-v6-moody.mp4",
