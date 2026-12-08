@@ -428,11 +428,12 @@
           "archivo_respaldo": "escuchame-v6-moody.mp4"
         },
         {
-          "archivo": "escuchame-v7-byn.mp4",
-          "version": "blanco y negro",
+          "archivo": "escuchame-v7-byn-hdr.mp4",
+          "version": "blanco y negro · HDR máx. calidad",
           "caption": "Escúchame Mujer🖤 para los que vivimos la época de los infrarrojos\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "escuchame-v7-byn.mp4"
         }
       ]
     },
