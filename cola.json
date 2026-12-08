@@ -206,7 +206,15 @@
           "caption": "Danos 5 segundos para convencerte de que nos sigas🥹🎶 Salitre de Manuel Carrasco y Camilo🩵\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas",
           "publicado": "2026-12-08T15:23:17Z",
           "media_id": "18436952047147761",
-          "archivo_respaldo": "salitre-noche-v2-frio.mp4"
+          "archivo_respaldo": "salitre-noche-v2-frio.mp4",
+          "reemplazado": {
+            "media_id_original": "18436952047147761",
+            "media_id": "18113787923188282",
+            "archivo": "salitre-noche-v2-frio-alt2.mp4",
+            "fecha": "2026-12-08T19:25:00Z",
+            "motivo": "2 visualizaciones tras 4 h",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "salitre-noche-v3-vintage.mp4",
@@ -458,7 +466,15 @@
             "archivo": "cuando-nadie-v1-calido-alt.mp4",
             "fecha": "2026-12-08T18:50:00Z",
             "motivo": "0 visualizaciones tras ~9 h",
-            "original_borrado": false
+            "original_borrado": false,
+            "segundo_reemplazo": {
+              "media_id_original": "17959672890312741",
+              "media_id": "17973580616964252",
+              "archivo": "cuando-nadie-v1-calido-alt2.mp4",
+              "fecha": "2026-12-08T19:25:00Z",
+              "motivo": "la primera alternativa también se quedó en 2 views"
+            },
+            "aviso_reemplazo_0": true
           }
         },
         {
