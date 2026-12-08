@@ -386,11 +386,12 @@
           "archivo_respaldo": "escuchame-v2-frio.mp4"
         },
         {
-          "archivo": "escuchame-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "escuchame-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "Te acordabas de esta canción de Fondo Flamenco?🥹 Comenta si te la pasaron por bluetooth o por infrarrojos👇\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "escuchame-v3-vintage.mp4"
         },
         {
           "archivo": "escuchame-v4-cine.mp4",
