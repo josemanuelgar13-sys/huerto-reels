@@ -542,11 +542,12 @@
           "archivo_respaldo": "fue-v6-moody.mp4"
         },
         {
-          "archivo": "fue-v7-byn.mp4",
-          "version": "blanco y negro",
+          "archivo": "fue-v7-byn-hdr.mp4",
+          "version": "blanco y negro · HDR máx. calidad",
           "caption": "Fue🖤 Manuel Carrasco\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "fue-v7-byn.mp4"
         }
       ]
     },
