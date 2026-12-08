@@ -255,11 +255,12 @@
           "archivo_respaldo": "ytcsn-estribillo-v2-frio.mp4"
         },
         {
-          "archivo": "ytcsn-estribillo-v3-vintage.mp4",
-          "version": "vintage",
+          "archivo": "ytcsn-estribillo-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
           "caption": "Esto es solo el estribillo… la historia completa está en el link del perfil🤫🦩\n\nY Tú Como Si Nada✨",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "ytcsn-estribillo-v3-vintage.mp4"
         },
         {
           "archivo": "ytcsn-estribillo-v4-cine.mp4",
