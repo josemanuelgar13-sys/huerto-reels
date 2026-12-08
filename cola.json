@@ -598,11 +598,12 @@
           "archivo_respaldo": "tarifa-mix-v4-cine.mp4"
         },
         {
-          "archivo": "tarifa-mix-v5-luminoso.mp4",
-          "version": "luminoso natural",
+          "archivo": "tarifa-mix-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
           "caption": "Una guitarra, dos gafas de sol y tres canciones de Alejandro Sanz😎🎶 desde Tarifa\n\nY Tú Como Si Nada🦩✨ ya revolotea por todas las plataformas\n\nQué canción queréis que versionemos ahora?? Comenta👇",
           "publicado": null,
-          "media_id": null
+          "media_id": null,
+          "archivo_respaldo": "tarifa-mix-v5-luminoso.mp4"
         },
         {
           "archivo": "tarifa-mix-v6-moody.mp4",
