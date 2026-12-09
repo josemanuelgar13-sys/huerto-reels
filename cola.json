@@ -892,6 +892,62 @@
           "media_id": null
         }
       ]
+    },
+    {
+      "id": "ytcsn-50euros",
+      "titulo": "Y Tú Como Si Nada - promo \"hemos pagado 50€\"",
+      "hora": "21:00",
+      "versiones": [
+        {
+          "archivo": "ytcsn-50euros-v1-calido-hdr.mp4",
+          "version": "cálido atardecer · HDR máx. calidad",
+          "caption": "Hemos pagado 50€ para que escuches 15 segundos de nuestra canción🥹💸\n\nSí, te ha salido por un anuncio y no pasa nada. Somos dos amigos con dos guitarras, sin equipo ni nada detrás, y esta es la forma que hemos encontrado de que nos escuche gente nueva🦩\n\nSi te han gustado estos segundos, Y Tú Como Si Nada✨ está entera en todas las plataformas, link en el perfil. Cuéntanos qué te parece, leemos todos los comentarios👇",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v2-frio-hdr.mp4",
+          "version": "frío y limpio · HDR máx. calidad",
+          "caption": "Oficialmente te hemos comprado por 50€… ahora nos perteneces🤣🦩\n\nTranqui, el trato es fácil: escucha Y Tú Como Si Nada✨ entera en Spotify y nos cuentas qué te ha parecido. Leemos todos los comentarios🩵",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v3-vintage-hdr.mp4",
+          "version": "vintage · HDR máx. calidad",
+          "caption": "50€ invertidos en que nos escuches 15 segundos💸🎸 ¿Ha merecido la pena?? Dínoslo en comentarios, los leemos todos👇\n\nY Tú Como Si Nada🦩✨ entera en todas las plataformas",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v4-cine-hdr.mp4",
+          "version": "cine (teal & orange) · HDR máx. calidad",
+          "caption": "Hemos pagado 50€ para que escuches nuestra canción 15 segundos🥹\n\nY si no es lo tuyo, no pasa nada: mándasela a alguien que sí la vaya a disfrutar, tardas 2 segundos y nos ayudas muchísimo🫶\n\nY Tú Como Si Nada🦩✨ link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v5-luminoso-hdr.mp4",
+          "version": "luminoso natural · HDR máx. calidad",
+          "caption": "Nos hemos gastado 50€ en ti y ni siquiera nos conoces🤣💸 Ahora ya sí: somos El Huerto de Ataecina🌱🦩\n\nY Tú Como Si Nada✨ está entera en Spotify. Cuéntanos qué te transmite, los leemos todos👇",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v6-moody-hdr.mp4",
+          "version": "contraste alto, moody · HDR máx. calidad",
+          "caption": "Te hemos comprado 15 segundos de tu vida por 50€… ¿nos regalas 3 minutos más?🥹🦩\n\nY Tú Como Si Nada✨ entera en todas las plataformas, link en el perfil",
+          "publicado": null,
+          "media_id": null
+        },
+        {
+          "archivo": "ytcsn-50euros-v7-byn-hdr.mp4",
+          "version": "blanco y negro · HDR máx. calidad",
+          "caption": "Hemos pagado 50€ para que escuches nuestra canción🖤🦩\n\nY Tú Como Si Nada✨ en todas las plataformas. Si te ha gustado, cuéntanoslo, leemos todos los comentarios",
+          "publicado": null,
+          "media_id": null
+        }
+      ]
     }
   ]
 }
