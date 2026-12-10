@@ -5,7 +5,7 @@
     {
       "id": "cinco-segundos",
       "titulo": "Danos 5 segundos (Y Tú Como Si Nada)",
-      "hora": "06:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "ytcsn-cinco-segundos-v1-calido.mp4",
@@ -62,7 +62,9 @@
           "media_id": null,
           "archivo_respaldo": "ytcsn-cinco-segundos-v7-byn.mp4"
         }
-      ]
+      ],
+      "hora_anterior": "06:00",
+      "cancelado": "2026-12-10 a petición del grupo"
     },
     {
       "id": "yano",
@@ -843,7 +845,7 @@
     {
       "id": "ytcsn-atardecer",
       "titulo": "Y Tú Como Si Nada - promo atardecer junto al mar",
-      "hora": "13:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "ytcsn-atardecer-v1-calido-hdr.mp4",
@@ -894,7 +896,9 @@
           "publicado": null,
           "media_id": null
         }
-      ]
+      ],
+      "hora_anterior": "13:00",
+      "cancelado": "2026-12-10 a petición del grupo"
     },
     {
       "id": "ytcsn-50euros",
