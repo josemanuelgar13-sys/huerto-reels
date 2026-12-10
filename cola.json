@@ -789,7 +789,7 @@
     {
       "id": "nino",
       "titulo": "NIÑO (Milo J)",
-      "hora": "01:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "nino-v1-calido.mp4",
@@ -840,7 +840,9 @@
           "publicado": null,
           "media_id": null
         }
-      ]
+      ],
+      "hora_anterior": "01:00",
+      "cancelado": "2026-12-10 a petición del grupo"
     },
     {
       "id": "ytcsn-atardecer",
