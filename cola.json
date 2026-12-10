@@ -552,7 +552,15 @@
           "media_id": "17921246982468547",
           "archivo_respaldo": "fue-v2-frio.mp4",
           "archivo_alt": "fue-v2-frio-hdr-alt2.mp4",
-          "nota": "subida atrasada tras el límite de uso (10 dic)"
+          "nota": "subida atrasada tras el límite de uso (10 dic)",
+          "reemplazado": {
+            "media_id_original": "17921246982468547",
+            "media_id": "18459332620192586",
+            "archivo": "fue-v2-frio-hdr-alt2.mp4",
+            "fecha": "2026-12-10T19:17:00Z",
+            "motivo": "1 visualizaciones a los 67 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "fue-v3-vintage-hdr.mp4",
