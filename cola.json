@@ -290,8 +290,8 @@
           "archivo": "ytcsn-estribillo-v4-cine-hdr.mp4",
           "version": "cine (teal & orange) · HDR máx. calidad",
           "caption": "Qué te transmite esta canción?🥹🦩\n\nEscúchala entera en Spotify: Y Tú Como Si Nada✨",
-          "publicado": null,
-          "media_id": null,
+          "publicado": "2026-12-10T18:06:41Z",
+          "media_id": "17977877781179297",
           "archivo_respaldo": "ytcsn-estribillo-v4-cine.mp4"
         },
         {
@@ -840,7 +840,7 @@
     {
       "id": "ytcsn-atardecer",
       "titulo": "Y Tú Como Si Nada - promo atardecer junto al mar",
-      "hora": "13:00-PAUSADO-10dic",
+      "hora": "13:00",
       "versiones": [
         {
           "archivo": "ytcsn-atardecer-v1-calido-hdr.mp4",
