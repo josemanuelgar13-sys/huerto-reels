@@ -719,7 +719,15 @@
           "publicado": "2026-12-12T19:12:52Z",
           "media_id": "18081810380450176",
           "archivo_respaldo": "potra-salvaje-v6-moody.mp4",
-          "archivo_alt": "potra-salvaje-v6-moody-hdr-alt2.mp4"
+          "archivo_alt": "potra-salvaje-v6-moody-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18081810380450176",
+            "media_id": "18134549107880788",
+            "archivo": "potra-salvaje-v6-moody-hdr-alt2.mp4",
+            "fecha": "2026-12-12T21:09:25Z",
+            "motivo": "0 visualizaciones a los 106 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "potra-salvaje-v7-byn-hdr.mp4",
