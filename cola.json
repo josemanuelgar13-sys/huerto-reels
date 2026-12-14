@@ -497,7 +497,15 @@
           "publicado": "2026-12-14T17:13:30Z",
           "media_id": "17885197671543496",
           "caption_anterior": "Qué te transmite esta canción?🥹🦩\n\nEscúchala entera en Spotify: Y Tú Como Si Nada✨",
-          "archivo_alt": "ytcsn-estribillo-n1-dorado-hdr-alt2.mp4"
+          "archivo_alt": "ytcsn-estribillo-n1-dorado-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "17885197671543496",
+            "media_id": "18040318478911009",
+            "archivo": "ytcsn-estribillo-n1-dorado-hdr-alt2.mp4",
+            "fecha": "2026-12-14T23:29:07Z",
+            "motivo": "144 visualizaciones a los 345 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "ytcsn-estribillo-n2-pastel-hdr.mp4",
