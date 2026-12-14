@@ -581,7 +581,15 @@
           "publicado": "2026-12-14T01:22:51Z",
           "media_id": "17906843553373099",
           "archivo_respaldo": "primera-persona-v7-byn.mp4",
-          "archivo_alt": "primera-persona-v7-byn-hdr-alt2.mp4"
+          "archivo_alt": "primera-persona-v7-byn-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "17906843553373099",
+            "media_id": null,
+            "archivo": "primera-persona-v7-byn-hdr-alt2.mp4",
+            "fecha": "2026-12-14T05:07:00Z",
+            "motivo": "0 visualizaciones a los 224 min; Instagram rechazó la publicación de la alternativa (error desconocido, 2 intentos)",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "primera-persona-n1-dorado-hdr.mp4",
