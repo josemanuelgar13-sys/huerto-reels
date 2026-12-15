@@ -515,7 +515,15 @@
           "publicado": "2026-12-15T17:13:04Z",
           "media_id": "18107165165418296",
           "caption_anterior": "Compártela con quien hizo como si nada😶‍🌫️🦩\n\nY Tú Como Si Nada✨ entera en Spotify y todas las plataformas",
-          "archivo_alt": "ytcsn-estribillo-n2-pastel-hdr-alt2.mp4"
+          "archivo_alt": "ytcsn-estribillo-n2-pastel-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18107165165418296",
+            "media_id": "17936905602424133",
+            "archivo": "ytcsn-estribillo-n2-pastel-hdr-alt2.mp4",
+            "fecha": "2026-12-15T21:24:20Z",
+            "motivo": "109 visualizaciones a los 250 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "ytcsn-estribillo-n3-film-verde-hdr.mp4",
