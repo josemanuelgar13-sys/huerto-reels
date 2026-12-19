@@ -1354,7 +1354,15 @@
           "publicado": "2026-12-19T19:08:18Z",
           "media_id": "18140552830679821",
           "caption_anterior": "El móvil apoyado en el coche del Paco y la bahía de fondo🚗🌅 así se graba una Potra Salvaje flamenca\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
-          "archivo_alt": "potra-salvaje-n6-vivo-hdr-alt2.mp4"
+          "archivo_alt": "potra-salvaje-n6-vivo-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18140552830679821",
+            "media_id": "18008091723046335",
+            "archivo": "potra-salvaje-n6-vivo-hdr-alt2.mp4",
+            "fecha": "2026-12-19T23:25:21Z",
+            "motivo": "2 visualizaciones a los 230 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "potra-salvaje-n7-matte-hdr.mp4",
