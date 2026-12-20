@@ -959,7 +959,15 @@
           "publicado": "2026-12-20T09:07:55Z",
           "media_id": "18144363895621217",
           "caption_anterior": "Danos 5 segundos para convencerte de que nos sigas🙏🎶 Cuando nadie me ve, del maestro @alejandrosanz\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
-          "archivo_alt": "cuando-nadie-n6-vivo-alt2.mp4"
+          "archivo_alt": "cuando-nadie-n6-vivo-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18144363895621217",
+            "media_id": "18119861387112721",
+            "archivo": "cuando-nadie-n6-vivo-alt2.mp4",
+            "fecha": "2026-12-20T11:25:28Z",
+            "motivo": "1 visualizaciones a los 111 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "cuando-nadie-n7-matte.mp4",
@@ -1484,7 +1492,15 @@
           "publicado": "2026-12-20T03:08:41Z",
           "media_id": "18123223136047878",
           "caption_anterior": "Danos 5 segundos para convencerte de que nos sigas🙏 La Tortura de Shakira y Alejandro Sanz, a nuestra manera🎸\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
-          "archivo_alt": "la-tortura-n6-vivo-hdr-alt2.mp4"
+          "archivo_alt": "la-tortura-n6-vivo-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18123223136047878",
+            "media_id": "18109985192370572",
+            "archivo": "la-tortura-n6-vivo-hdr-alt2.mp4",
+            "fecha": "2026-12-20T11:07:24Z",
+            "motivo": "4 visualizaciones a los 470 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "la-tortura-n7-matte-hdr.mp4",
