@@ -188,7 +188,7 @@
     {
       "id": "golpito",
       "titulo": "Al Golpito (Quevedo) con guitarra flamenca",
-      "hora": "14:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "golpito-v1-calido.mp4",
@@ -304,12 +304,13 @@
           "caption_anterior": "Una flamenca, la terraza y Al Golpito de Quevedo. No hace falta más🥹❤️‍🔥🎶\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "14:00"
     },
     {
       "id": "salitre-noche",
       "titulo": "Salitre (Manuel Carrasco y Camilo) - terraza del Albaicín de noche",
-      "hora": "16:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "salitre-noche-v1-calido.mp4",
@@ -432,12 +433,13 @@
           "caption_anterior": "Este Carmen del Albaicín es el que dio nombre a nuestro grupo🌱🦩 y aquí cantamos Salitre✨\n\nNuestra canción nueva, Y Tú Como Si Nada, en el link del perfil🩵"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "16:00"
     },
     {
       "id": "ytcsn-estribillo",
       "titulo": "Y Tú Como Si Nada - estribillo",
-      "hora": "18:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "ytcsn-estribillo-v1-calido.mp4",
@@ -569,12 +571,13 @@
           "caption_anterior": "Esto es solo el estribillo… la historia completa está en el link del perfil🤫🦩\n\nY Tú Como Si Nada✨"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "18:00"
     },
     {
       "id": "primera-persona",
       "titulo": "A la Primera Persona (Alejandro Sanz)",
-      "hora": "02:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "primera-persona-v1-calido-hdr.mp4",
@@ -708,12 +711,13 @@
           "caption_anterior": "Danos 5 segundos para convencerte de que nos sigas🙏🎶 A la Primera Persona de Alejandro Sanz\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "02:00"
     },
     {
       "id": "escuchame",
       "titulo": "Escúchame Mujer (Fondo Flamenco) - nostalgia",
-      "hora": "22:00",
+      "hora": "20:00",
       "versiones": [
         {
           "archivo": "escuchame-v1-calido-hdr.mp4",
@@ -829,12 +833,13 @@
           "caption_anterior": "Te acordabas de esta canción de Fondo Flamenco?🥹 Comenta si te la pasaron por bluetooth o por infrarrojos👇\n\nNuestra canción nueva, Y Tú Como Si Nada🦩✨, en el link del perfil"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "22:00"
     },
     {
       "id": "cuando-nadie-me-ve",
       "titulo": "Cuando nadie me ve (Alejandro Sanz) - huerto del Albaicín",
-      "hora": "10:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "cuando-nadie-v1-calido-hq-hq.mp4",
@@ -984,7 +989,8 @@
           "caption_anterior": "Cuando nadie me ve🥹 desde el Carmen del Albaicín que dio nombre al huerto de Ataecina🌱✨\n\nNuestra canción nueva, Y Tú Como Si Nada🦩, en el link del perfil"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "10:00"
     },
     {
       "id": "fue",
@@ -1258,7 +1264,7 @@
     {
       "id": "potra-salvaje",
       "titulo": "Potra Salvaje por bulerías - con Gonza y Paco de Jauja en La Casería",
-      "hora": "20:00",
+      "hora": "16:00",
       "versiones": [
         {
           "archivo": "potra-salvaje-v1-calido.mp4",
@@ -1391,7 +1397,8 @@
           "caption_anterior": "Con el alcalde de Jauja hay que portarse bien🤣🎩 Potra Salvaje por bulerías con Gonza y Paco\n\nQueréis que la hagamos entera?? Comenta👇 y escucha Y Tú Como Si Nada🦩✨ en el link del perfil"
         }
       ],
-      "aviso_agotado": true
+      "aviso_agotado": true,
+      "hora_anterior": "20:00"
     },
     {
       "id": "la-tortura",
@@ -1642,7 +1649,7 @@
     {
       "id": "ytcsn-50euros",
       "titulo": "Y Tú Como Si Nada - promo \"hemos pagado 50€\"",
-      "hora": "21:00",
+      "hora": "CANCELADO",
       "versiones": [
         {
           "archivo": "ytcsn-50euros-v1-calido-hdr.mp4",
@@ -1748,7 +1755,8 @@
           "publicado": null,
           "media_id": null
         }
-      ]
+      ],
+      "hora_anterior": "21:00"
     }
   ]
 }
