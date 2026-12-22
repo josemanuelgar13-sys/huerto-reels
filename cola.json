@@ -1518,7 +1518,15 @@
           "caption": "Potra Salvaje como nunca la habías escuchado: por bulerías🐎💃 desde La Casería\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
           "publicado": "2026-12-22T15:05:30Z",
           "media_id": "18004298400013804",
-          "archivo_alt": "potra-salvaje-m1-teal-naranja-hdr-alt2.mp4"
+          "archivo_alt": "potra-salvaje-m1-teal-naranja-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18004298400013804",
+            "media_id": "18517161967098463",
+            "archivo": "potra-salvaje-m1-teal-naranja-hdr-alt2.mp4",
+            "fecha": "2026-12-22T17:12:37Z",
+            "motivo": "1 visualizaciones a los 115 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "potra-salvaje-m2-rosado-hdr.mp4",
