@@ -188,7 +188,15 @@
           "caption": "Una de las más bonitas de Manuel Carrasco, la conocías??🥹🎶\n\nEscucha Y Tú Como Si Nada🦩✨ en el link de nuestro perfil🩵\n\nQueréis que la hagamos entera?? Comenta👇",
           "publicado": "2026-12-23T11:08:13Z",
           "media_id": "18152608210603212",
-          "archivo_alt": "yano-m1-teal-naranja-hdr-alt2.mp4"
+          "archivo_alt": "yano-m1-teal-naranja-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18152608210603212",
+            "media_id": "18022699043967310",
+            "archivo": "yano-m1-teal-naranja-hdr-alt2.mp4",
+            "fecha": "2026-12-23T13:08:23Z",
+            "motivo": "1 visualizaciones a los 110 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "yano-m2-rosado-hdr.mp4",
