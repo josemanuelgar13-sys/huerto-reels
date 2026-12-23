@@ -1783,7 +1783,15 @@
           "caption": "Quién se acuerda de este temazo??🥹🔥 La Tortura aflamencada desde La Casería\n\nDale una oreja a Y Tú Como Si Nada🦩✨ que la acabamos de sacar‼️",
           "publicado": "2026-12-23T03:11:31Z",
           "media_id": "18400345225226217",
-          "archivo_alt": "la-tortura-m1-teal-naranja-hdr-alt2.mp4"
+          "archivo_alt": "la-tortura-m1-teal-naranja-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18400345225226217",
+            "media_id": "18138874630855951",
+            "archivo": "la-tortura-m1-teal-naranja-hdr-alt2.mp4",
+            "fecha": "2026-12-23T05:17:00Z",
+            "motivo": "0 visualizaciones a los 117 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "la-tortura-m2-rosado-hdr.mp4",
