@@ -1836,7 +1836,15 @@
           "caption": "La Tortura con dos guitarras y la bahía de fondo🌊🎶 hasta que Shakira o el maestro nos den un like🤣\n\nY Tú Como Si Nada🦩✨ ya revolotea por todas las plataformas",
           "publicado": "2026-12-24T03:08:35Z",
           "media_id": "17963202012081616",
-          "archivo_alt": "la-tortura-m2-rosado-hdr-alt2.mp4"
+          "archivo_alt": "la-tortura-m2-rosado-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "17963202012081616",
+            "media_id": "18067707617799891",
+            "archivo": "la-tortura-m2-rosado-hdr-alt2.mp4",
+            "fecha": "2026-12-24T05:09:00Z",
+            "motivo": "0 visualizaciones a los 113 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "la-tortura-m3-cross-hdr.mp4",
