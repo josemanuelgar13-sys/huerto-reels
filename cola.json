@@ -205,7 +205,15 @@
           "caption": "Ya No✨ cantando bajo el olivo hasta que Manuel Carrasco nos dé un like🤣❤️‍🔥\n\nY Tú Como Si Nada🦩 ya revolotea por todas las plataformas",
           "publicado": "2026-12-24T11:08:25Z",
           "media_id": "18346485220279197",
-          "archivo_alt": "yano-m2-rosado-hdr-alt2.mp4"
+          "archivo_alt": "yano-m2-rosado-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18346485220279197",
+            "media_id": "18123369872047910",
+            "archivo": "yano-m2-rosado-hdr-alt2.mp4",
+            "fecha": "2026-12-24T13:20:20Z",
+            "motivo": "0 visualizaciones a los 110 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "yano-m3-cross-hdr.mp4",
