@@ -935,7 +935,15 @@
           "caption": "Escúchame Mujer🖤 para los que vivimos la época de los infrarrojos\n\nY Tú Como Si Nada🦩✨ nuestra nueva canción, en todas las plataformas",
           "publicado": "2026-12-25T19:10:00Z",
           "media_id": "18004386300112399",
-          "archivo_alt": "escuchame-m4-rojo-intenso-hdr-alt2.mp4"
+          "archivo_alt": "escuchame-m4-rojo-intenso-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18004386300112399",
+            "media_id": "18109135748409927",
+            "archivo": "escuchame-m4-rojo-intenso-hdr-alt2.mp4",
+            "fecha": "2026-12-25T21:15:02Z",
+            "motivo": "0 visualizaciones a los 109 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "escuchame-m5-lavanda-hdr.mp4",
