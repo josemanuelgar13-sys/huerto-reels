@@ -1333,7 +1333,15 @@
           "caption": "FUE de Manuel Carrasco❤️‍🔥🎶 danos 5 segundos para convencerte\n\nSi te ha gustado esta versión, escucha la canción que acabamos de sacar: Y Tú Como Si Nada🦩✨ Pincha en el link de nuestro perfil‼️",
           "publicado": "2026-12-27T07:16:39Z",
           "media_id": "18133434886866879",
-          "archivo_alt": "fue-m5-lavanda-hdr-alt2.mp4"
+          "archivo_alt": "fue-m5-lavanda-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18133434886866879",
+            "media_id": "18125821861981210",
+            "archivo": "fue-m5-lavanda-hdr-alt2.mp4",
+            "fecha": "2026-12-27T09:07:45Z",
+            "motivo": "0 visualizaciones a los 102 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "fue-m6-luz-alta-hdr.mp4",
