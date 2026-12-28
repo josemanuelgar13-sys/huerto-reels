@@ -1358,7 +1358,15 @@
           "caption": "Danos 5 segundos para convencerte de que nos sigas🙏 Fue, del maestro Manuel Carrasco🥹\n\nY Tú Como Si Nada🦩✨ ya está en todas las plataformas🩵",
           "publicado": "2026-12-28T07:08:25Z",
           "media_id": "18133218829890798",
-          "archivo_alt": "fue-m6-luz-alta-hdr-alt2.mp4"
+          "archivo_alt": "fue-m6-luz-alta-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18133218829890798",
+            "media_id": "18129858346918272",
+            "archivo": "fue-m6-luz-alta-hdr-alt2.mp4",
+            "fecha": "2026-12-28T09:17:59Z",
+            "motivo": "1 visualizaciones a los 111 min",
+            "original_borrado": false
+          }
         },
         {
           "archivo": "fue-m7-bleach-hdr.mp4",
