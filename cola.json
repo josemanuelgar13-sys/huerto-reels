@@ -994,7 +994,8 @@
           "media_id": "18108497993470774"
         }
       ],
-      "hora_anterior": "22:00"
+      "hora_anterior": "22:00",
+      "aviso_agotado": true
     },
     {
       "id": "cuando-nadie-me-ve",
