@@ -1777,7 +1777,8 @@
           "media_id": "18097408529233301"
         }
       ],
-      "hora_anterior": "20:00"
+      "hora_anterior": "20:00",
+      "aviso_agotado": true
     },
     {
       "id": "la-tortura",
