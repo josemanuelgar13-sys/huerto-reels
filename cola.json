@@ -1385,7 +1385,8 @@
           "publicado": "2026-12-29T07:08:30Z",
           "media_id": "18134851828890320"
         }
-      ]
+      ],
+      "aviso_agotado": true
     },
     {
       "id": "tarifa-mix",
