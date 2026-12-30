@@ -2239,7 +2239,15 @@
           "publicado": "2026-12-30T13:54:50Z",
           "media_id": "18213213139375142",
           "nota": "subido a mano por petición del usuario",
-          "archivo_alt": "villancico-juan-debel-hdr-alt2.mp4"
+          "archivo_alt": "villancico-juan-debel-hdr-alt2.mp4",
+          "reemplazado": {
+            "media_id_original": "18213213139375142",
+            "media_id": "17902492803616015",
+            "archivo": "villancico-juan-debel-hdr-alt2.mp4",
+            "fecha": "2026-12-30T17:09:36Z",
+            "motivo": "120 visualizaciones a los 184 min",
+            "original_borrado": false
+          }
         }
       ]
     }
